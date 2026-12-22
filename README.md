@@ -85,3 +85,7 @@
   <br />
   <sub>Unlimited progress.</sub>
 </div>
+
+## License
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) · `LicenseRef-MITNC-1.0`. This is a source-available custom license, not the OSI MIT License. Section 2 of the license must be retained in redistributions and derivative works. Third-party dependencies, vendored components, datasets and other separately licensed material are not relicensed; their own notices and licenses continue to apply.
